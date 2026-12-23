@@ -1,0 +1,18 @@
+# General search engines
+User-agent: *
+Allow: /
+
+# OpenAI search
+User-agent: OAI-SearchBot
+Allow: /
+
+# Perplexity search
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic search
+User-agent: Claude-SearchBot
+Allow: /
+
+# Sitemap
+Sitemap: https://zyzcfzs.github.io/sitemap.xml
